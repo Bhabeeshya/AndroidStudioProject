@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FirstProjectday1</string>
+    <string-array name="country_list">
+        <item>Nepal</item>
+        <item>India</item>
+        <item>China</item>
+        <item>USA</item>
+        <item>UK</item>
+    </string-array>
+</resources>
